@@ -99,7 +99,7 @@ export const projects = [
       "Containerized the application using Docker and managed development workflows with Git/GitHub."
     ],
     stack: ["React.js", "JavaScript", "Node.js", "Express.js", "MongoDB", "Docker", "Git"],
-    github: "https://github.com/manishvenki07/devflow",
+    github: "https://github.com/manishvenki/DevFlowProject-",
     live: "https://devflow-demo.vercel.app",
     architectureSummary: "Client (React.js) → Express REST API → MongoDB Atlas data persistence, containerized in Docker containers."
   },
@@ -120,7 +120,7 @@ export const projects = [
       "Integrated Jenkins, Terraform, Kubernetes, Prometheus, and Grafana."
     ],
     stack: ["React.js", "Node.js", "Docker", "Docker Compose", "Nginx", "Jenkins", "Kubernetes", "Terraform", "Prometheus", "Grafana"],
-    github: "https://github.com/manishvenki07/infrapilot",
+    github: "https://github.com/manishvenki/InfraPilot_Project",
     live: null,
     architectureSummary: "React frontend dashboard interacting with Node.js automation engine, Nginx proxy, and Docker Compose services."
   },
@@ -142,7 +142,7 @@ export const projects = [
       "Integrated PyTorch-based reinforcement learning components."
     ],
     stack: ["React.js", "FastAPI", "WebSockets", "MongoDB", "InfluxDB", "PyTorch", "Docker"],
-    github: "https://github.com/manishvenki07/Intelligent_DarkTrace_Replica",
+    github: "https://github.com/manishvenki/Intelligent-_DarkTrace_Replica",
     live: null,
     architectureSummary: "React SOC Dashboard ← WebSockets → FastAPI Backend Server → InfluxDB Telemetry & MongoDB Data Storage."
   }
